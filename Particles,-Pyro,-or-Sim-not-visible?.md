@@ -1,7 +1,3 @@
-Re: particles and smoke not visible
-
-Hope this below helps :) 
-
 Caching with Houdini:
 
 In Procedural animations, each simulation pyro, particles or other are cached into the “geo” folder. This usually results on sizable  « .bgeo » sequences
