@@ -1,7 +1,6 @@
-To visualize the compositing method:
-_Scroll down to "Process section", visit _ [Project](https://stevedatelier.com/project/normandie-part-1)
-
 **To render the environment (find it in folder "video")**
+
+<br/>
 
 A. To Play background in **Viewport**
 This is where you don't need a render you simply want to see what your animation will look like
@@ -10,6 +9,8 @@ This is where you don't need a render you simply want to see what your animation
 1. Go to the camera node and turn on background image
 
 <img src="https://github.com/stevedatelier/Houdini-Simulations/blob/master/img/viewport_play.jpg" width="60%">.
+
+<br/>
 
 B. To Render
 
@@ -21,9 +22,18 @@ B. To Render
 
 <img src="https://github.com/stevedatelier/Houdini-Simulations/blob/master/img/Compositing_with_After_effects_or_Nuke.jpg" width="60%">.
 
+<br/>
 
 Mantra Method:
 
 1. Make sure you are in the right camera view. In camera settings, turn on background image
 1. After the image sequence is loaded you can render
 1. This method is not ideal, for it is best to add a background in Post with a compositing software
+
+<br/>
+
+Visualize the compositing method:
+
+_Scroll down to_ "_Process section_", _visit_ [Project](https://stevedatelier.com/project/normandie-part-1)
+
+<br/>
