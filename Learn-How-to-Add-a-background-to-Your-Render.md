@@ -1,0 +1,27 @@
+To visualize the compositing method:
+_Scroll down to "Process section", visit _ [Project](https://stevedatelier.com/project/normandie-part-1)
+
+**To render the environment (find it in folder "video")**
+
+A. To Play background in **Viewport**
+This is where you don't need a render you simply want to see what your animation will look like
+
+1. Camera: make sure you are viewing your scene through the right camera _(Camera1)_
+1. Go to the camera node and turn on background image
+viewport_play.jpg
+
+B. To Render
+
+**Redshift Method:** (Use my render setups already in place)
+
+1. The easiest way to add a background (video/image sequence) would be to render your geometry with a Matte (transparent background) 
+1. Save your pass as ".exr" (always use "EXR"). Import your pass to Nuke or After effects
+1. Merge your pass and background (video/image sequence) by simply adding on top
+Compositing_with_After_effects_or_Nuke.jpg
+
+
+Mantra Method:
+
+1. Make sure you are in the right camera view. In camera settings, turn on background image
+1. After the image sequence is loaded you can render
+1. This method is not ideal, for it is best to add a background in Post with a compositing software
