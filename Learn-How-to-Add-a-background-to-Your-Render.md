@@ -8,7 +8,8 @@ This is where you don't need a render you simply want to see what your animation
 
 1. Camera: make sure you are viewing your scene through the right camera _(Camera1)_
 1. Go to the camera node and turn on background image
-viewport_play.jpg
+
+<img src="https://github.com/stevedatelier/Houdini-Simulations/blob/master/img/viewport_play.jpg" width="60%">.
 
 B. To Render
 
@@ -17,7 +18,8 @@ B. To Render
 1. The easiest way to add a background (video/image sequence) would be to render your geometry with a Matte (transparent background) 
 1. Save your pass as ".exr" (always use "EXR"). Import your pass to Nuke or After effects
 1. Merge your pass and background (video/image sequence) by simply adding on top
-Compositing_with_After_effects_or_Nuke.jpg
+
+<img src="https://github.com/stevedatelier/Houdini-Simulations/blob/master/img/Compositing_with_After_effects_or_Nuke.jpg" width="60%">.
 
 
 Mantra Method:
