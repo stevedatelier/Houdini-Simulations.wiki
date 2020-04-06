@@ -8,7 +8,7 @@ This is where you don't need a render you simply want to see what your animation
 1. Camera: make sure you are viewing your scene through the right camera _(Camera1)_
 1. Go to the camera node and turn on background image
 
-<img src="https://github.com/stevedatelier/Houdini-Simulations/blob/master/img/viewport_play.jpg" width="60%">.
+<img src="https://github.com/stevedatelier/Houdini-Simulations/blob/master/img/viewport_play.jpg" width="100%">.
 
 <br/>
 
@@ -20,7 +20,7 @@ B. To Render
 1. Save your pass as ".exr" (always use "EXR"). Import your pass to Nuke or After effects
 1. Merge your pass and background (video/image sequence) by simply adding on top
 
-<img src="https://github.com/stevedatelier/Houdini-Simulations/blob/master/img/Compositing_with_After_effects_or_Nuke.jpg" width="60%">.
+<img src="https://github.com/stevedatelier/Houdini-Simulations/blob/master/img/Compositing_with_After_effects_or_Nuke.jpg" width="100%">.
 
 <br/>
 
