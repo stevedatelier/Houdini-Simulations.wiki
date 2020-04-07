@@ -12,6 +12,10 @@ This is a very general guideline _that I personally go through before or during 
 
 <br/>
 
+![Dive into network to cache](https://github.com/stevedatelier/Houdini-Simulations/blob/master/img/graph_markup_A.jpg)
+
+<br/>
+
 When you’re done caching. 
 
 Viewport playback: System has at least 64GB of memory for smooth play
