@@ -16,7 +16,7 @@ This is a very general guideline _that I personally go through before or during 
 
 <br/>
 
-When you’re done caching. 
+_When you’re done caching._ 
 
 Viewport playback: System has at least 64GB of memory for smooth play
 
