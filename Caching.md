@@ -12,7 +12,7 @@ This is a very general guideline _that I personally go through before or during 
 
 <br/>
 
-![Dive into network to cache](https://github.com/stevedatelier/Houdini-Simulations/blob/master/img/graph_markup_A.jpg)
+<img src="https://github.com/stevedatelier/Houdini-Simulations/blob/master/img/graph_markup_A.jpg" width="100%">.
 
 <br/>
 
